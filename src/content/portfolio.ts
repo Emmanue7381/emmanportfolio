@@ -20,6 +20,30 @@ export const profile = {
   tagline: "Building for the web today, engineering with AI tomorrow.",
 };
 
+export const chatbot = {
+  title: "Let’s talk",
+  subtitle: "Emmanuel’s portfolio assistant",
+  serviceLabel: "Chat via webhook",
+  greeting: "Hey there!",
+  introduction: "Ask me about Emmanuel’s projects, skills, or experience.",
+  prompts: [
+    "Tell me about his projects",
+    "What technologies does he use?",
+    "How can I contact him?",
+  ],
+  inputPlaceholder: "Write a message...",
+  sendingPlaceholder: "Waiting for a reply...",
+  sendLabel: "Send message",
+  closeLabel: "Close chat",
+  openLabel: "Open chat assistant",
+  webhookUrl: "https://emmyportfolio.app.n8n.cloud/webhook/portfolio-chat",
+  requestError: "I couldn’t get a reply. Please try again.",
+  unexpectedResponse: "The chat service returned an unexpected response.",
+  testWebhookNotListening:
+    "The n8n test webhook isn't listening. Start a test execution, or switch to its active production webhook URL.",
+  footerNote: "Messages are sent to the chat service",
+};
+
 export const contact = {
   email: "emmanebe097@gmail.com",
   // Free public key from web3forms.com (created for emmanebe097@gmail.com). Safe to keep here.
@@ -61,7 +85,11 @@ export const about = {
 export type SkillGroupIcon = "frontend" | "backend" | "database" | "ai" | "design";
 
 export const skillGroups: { title: string; icon: SkillGroupIcon; skills: string[] }[] = [
-  { title: "Frontend Development", icon: "frontend", skills: ["HTML", "CSS", "JavaScript", "React"] },
+  {
+    title: "Frontend Development",
+    icon: "frontend",
+    skills: ["HTML", "CSS", "JavaScript", "React"],
+  },
   { title: "Backend Development", icon: "backend", skills: ["Java", "Python"] },
   { title: "Database", icon: "database", skills: ["MongoDB"] },
   {

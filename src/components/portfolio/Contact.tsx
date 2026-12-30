@@ -16,7 +16,12 @@ export function Contact() {
 
   const details = [
     { Icon: Mail, label: "Email", value: contact.email, href: `mailto:${contact.email}` },
-    { Icon: Phone, label: "Phone", value: contact.phone, href: `tel:${contact.phone.replace(/\s/g, "")}` },
+    {
+      Icon: Phone,
+      label: "Phone",
+      value: contact.phone,
+      href: `tel:${contact.phone.replace(/\s/g, "")}`,
+    },
     { Icon: Linkedin, label: "LinkedIn", value: contact.linkedinLabel, href: contact.linkedin },
     { Icon: Github, label: "GitHub", value: contact.githubLabel, href: contact.github },
     { Icon: MapPin, label: "Location", value: contact.location },
@@ -41,7 +46,9 @@ export function Contact() {
     }
 
     if (!contact.web3formsKey) {
-      toast.error("The form isn't connected yet.", { description: `Please email ${contact.email} directly.` });
+      toast.error("The form isn't connected yet.", {
+        description: `Please email ${contact.email} directly.`,
+      });
       return;
     }
 
@@ -66,7 +73,9 @@ export function Contact() {
       toast.success("Message sent!", { description: "Emmanuel will get back to you soon." });
       form.reset();
     } catch {
-      toast.error("Couldn't send your message.", { description: "Please check your connection and try again." });
+      toast.error("Couldn't send your message.", {
+        description: "Please check your connection and try again.",
+      });
     } finally {
       setSending(false);
     }
@@ -86,7 +95,8 @@ export function Contact() {
                 Let's Build <span className="text-gradient">Something</span> Together
               </h2>
               <p className="mt-6 max-w-md text-muted-foreground">
-                Have a project idea, collaboration opportunity, or just want to connect? Feel free to reach out!
+                Have a project idea, collaboration opportunity, or just want to connect? Feel free
+                to reach out!
               </p>
               <a
                 href={`mailto:${contact.email}`}
@@ -96,7 +106,11 @@ export function Contact() {
               </a>
             </Reveal>
 
-            <Reveal delay={120} as="ul" className="mt-10 divide-y divide-border border-y border-border">
+            <Reveal
+              delay={120}
+              as="ul"
+              className="mt-10 divide-y divide-border border-y border-border"
+            >
               {details.map(({ Icon, label, value, href }) => {
                 const inner = (
                   <>
@@ -139,19 +153,47 @@ export function Contact() {
               className="glass rounded-[2rem] p-6 shadow-card sm:p-10"
               aria-label="Contact form"
             >
-              <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+              <input
+                type="checkbox"
+                name="botcheck"
+                className="hidden"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+              />
               <div className="grid gap-6 sm:grid-cols-2">
                 <div className="space-y-2">
                   <Label htmlFor="name">Full Name</Label>
-                  <Input id="name" name="name" autoComplete="name" placeholder="Your name" className={fieldClass} maxLength={100} />
+                  <Input
+                    id="name"
+                    name="name"
+                    autoComplete="name"
+                    placeholder="Your name"
+                    className={fieldClass}
+                    maxLength={100}
+                  />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="email">Email Address</Label>
-                  <Input id="email" name="email" type="email" autoComplete="email" placeholder="you@example.com" className={fieldClass} maxLength={255} />
+                  <Input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autoComplete="email"
+                    placeholder="you@example.com"
+                    className={fieldClass}
+                    maxLength={255}
+                  />
                 </div>
                 <div className="space-y-2 sm:col-span-2">
                   <Label htmlFor="subject">Subject</Label>
-                  <Input id="subject" name="subject" placeholder="What's this about?" className={fieldClass} maxLength={150} />
+                  <Input
+                    id="subject"
+                    name="subject"
+                    placeholder="What's this about?"
+                    className={fieldClass}
+                    maxLength={150}
+                  />
                 </div>
                 <div className="space-y-2 sm:col-span-2">
                   <Label htmlFor="message">Message</Label>
@@ -165,7 +207,13 @@ export function Contact() {
                   />
                 </div>
               </div>
-              <Button type="submit" variant="hero" size="xl" className="mt-8 w-full sm:w-auto" disabled={sending}>
+              <Button
+                type="submit"
+                variant="hero"
+                size="xl"
+                className="mt-8 w-full sm:w-auto"
+                disabled={sending}
+              >
                 <Send /> {sending ? "Sending…" : "Send Message"}
               </Button>
             </form>

@@ -83,10 +83,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Emmanuel Ebenezer — Portfolio" },
-      { name: "description", content: "Full-Stack Developer, AI/ML enthusiast and aspiring Generative AI Engineer." },
+      {
+        name: "description",
+        content: "Full-Stack Developer, AI/ML enthusiast and aspiring Generative AI Engineer.",
+      },
       { name: "author", content: "Emmanuel Ebenezer" },
       { property: "og:title", content: "Emmanuel Ebenezer — Portfolio" },
-      { property: "og:description", content: "Full-Stack Developer, AI/ML enthusiast and aspiring Generative AI Engineer." },
+      {
+        property: "og:description",
+        content: "Full-Stack Developer, AI/ML enthusiast and aspiring Generative AI Engineer.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

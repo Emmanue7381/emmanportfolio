@@ -40,7 +40,8 @@ export function Footer() {
             </ul>
           </nav>
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} {profile.firstName} {profile.lastName}. All rights reserved.
+            © {new Date().getFullYear()} {profile.firstName} {profile.lastName}. All rights
+            reserved.
           </p>
         </div>
       </div>

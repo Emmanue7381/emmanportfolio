@@ -14,7 +14,7 @@ import netlify from "@netlify/vite-plugin-tanstack-start";
 export default defineConfig({
   // Disable Lovable's default Cloudflare Nitro build
   // because Netlify's adapter handles deployment.
-  
+
   nitro: false,
 
   tanstackStart: {

@@ -4,7 +4,12 @@ import { Button } from "@/components/ui/button";
 import { projects } from "@/content/portfolio";
 import { Reveal } from "./Reveal";
 
-function ProjectLink({ href, label, children, variant }: {
+function ProjectLink({
+  href,
+  label,
+  children,
+  variant,
+}: {
   href: string;
   label: string;
   children: React.ReactNode;
@@ -24,7 +29,9 @@ function ProjectLink({ href, label, children, variant }: {
       variant={variant}
       size="lg"
       className="h-10 px-5"
-      onClick={() => toast(`${label} coming soon`, { description: "This link will be added shortly." })}
+      onClick={() =>
+        toast(`${label} coming soon`, { description: "This link will be added shortly." })
+      }
     >
       {children}
     </Button>
@@ -72,7 +79,10 @@ export function Projects() {
                   <p className="mt-5 leading-relaxed text-muted-foreground">{p.description}</p>
                   <ul className="mt-6 flex flex-wrap gap-2">
                     {p.tech.map((t) => (
-                      <li key={t} className="rounded-full bg-accent px-3.5 py-1.5 text-xs text-lavender-soft">
+                      <li
+                        key={t}
+                        className="rounded-full bg-accent px-3.5 py-1.5 text-xs text-lavender-soft"
+                      >
                         {t}
                       </li>
                     ))}

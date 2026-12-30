@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { About } from "@/components/portfolio/About";
 import { Career } from "@/components/portfolio/Career";
+import { Chatbot } from "@/components/portfolio/Chatbot";
 import { Contact } from "@/components/portfolio/Contact";
 import { Experience } from "@/components/portfolio/Experience";
 import { Footer } from "@/components/portfolio/Footer";
@@ -43,6 +44,7 @@ function Index() {
         <Contact />
       </main>
       <Footer />
+      <Chatbot />
     </>
   );
 }

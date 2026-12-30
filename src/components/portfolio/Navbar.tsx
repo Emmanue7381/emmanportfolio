@@ -46,7 +46,10 @@ export function Navbar() {
           scrolled ? "py-2.5 shadow-card" : "py-3",
         )}
       >
-        <a href="#home" className="flex items-baseline gap-1 font-display text-lg tracking-[0.18em]">
+        <a
+          href="#home"
+          className="flex items-baseline gap-1 font-display text-lg tracking-[0.18em]"
+        >
           {profile.logo}
           <span className="text-primary">.</span>
         </a>
@@ -74,7 +77,12 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <Button variant="ring" size="sm" className="hidden h-9 px-4 sm:inline-flex" onClick={openResume}>
+          <Button
+            variant="ring"
+            size="sm"
+            className="hidden h-9 px-4 sm:inline-flex"
+            onClick={openResume}
+          >
             <Download /> Resume
           </Button>
           <button

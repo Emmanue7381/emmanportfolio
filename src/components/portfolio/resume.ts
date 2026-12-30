@@ -10,6 +10,8 @@ export function openResume() {
     link.click();
     link.remove();
   } else {
-    toast("Resume coming soon", { description: "The downloadable resume will be available shortly." });
+    toast("Resume coming soon", {
+      description: "The downloadable resume will be available shortly.",
+    });
   }
 }

@@ -25,7 +25,10 @@ export function Hero() {
       <div className="relative mx-auto grid max-w-7xl gap-12 px-6 sm:px-10 lg:min-h-screen lg:grid-cols-12 lg:gap-0">
         {/* Left: intro */}
         <div className="relative z-10 flex flex-col justify-center lg:col-span-6 lg:py-32">
-          <p className="animate-rise text-sm text-muted-foreground" style={{ animationDelay: "0.1s" }}>
+          <p
+            className="animate-rise text-sm text-muted-foreground"
+            style={{ animationDelay: "0.1s" }}
+          >
             Hi, I'm
           </p>
           <h1
@@ -55,7 +58,10 @@ export function Hero() {
             <RotatingText words={profile.rotatingFocus} />
           </p>
 
-          <div className="animate-rise mt-9 flex flex-wrap items-center gap-3" style={{ animationDelay: "0.65s" }}>
+          <div
+            className="animate-rise mt-9 flex flex-wrap items-center gap-3"
+            style={{ animationDelay: "0.65s" }}
+          >
             <Button variant="hero" size="xl" asChild>
               <a href="#projects">
                 Explore My Work <ArrowDownRight />
@@ -66,10 +72,15 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="animate-rise mt-10 flex items-end gap-6" style={{ animationDelay: "0.8s" }}>
+          <div
+            className="animate-rise mt-10 flex items-end gap-6"
+            style={{ animationDelay: "0.8s" }}
+          >
             <div className="hidden sm:block">
               <span className="animate-draw-line block h-10 w-px bg-primary" />
-              <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em]">By curiosity & code</p>
+              <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em]">
+                By curiosity & code
+              </p>
             </div>
             <SocialLinks />
           </div>
@@ -93,7 +104,9 @@ export function Hero() {
                 )}
                 <span className="absolute inset-3 rounded-full border border-lavender/40" />
               </div>
-              <p className="mt-8 font-display text-2xl text-primary-foreground">Code · Data · Design</p>
+              <p className="mt-8 font-display text-2xl text-primary-foreground">
+                Code · Data · Design
+              </p>
             </div>
           </div>
         </div>
@@ -101,7 +114,11 @@ export function Hero() {
         {/* Right: quick facts */}
         <aside className="relative z-10 flex flex-col justify-center gap-8 pb-16 lg:col-span-2 lg:pb-0 lg:pl-8">
           {facts.map(({ Icon, title, sub }, i) => (
-            <div key={title} className="animate-rise" style={{ animationDelay: `${0.5 + i * 0.12}s` }}>
+            <div
+              key={title}
+              className="animate-rise"
+              style={{ animationDelay: `${0.5 + i * 0.12}s` }}
+            >
               <Icon className="h-5 w-5 text-primary" />
               <p className="mt-2 text-sm font-semibold">{title}</p>
               <p className="mt-0.5 text-xs text-muted-foreground">{sub}</p>
